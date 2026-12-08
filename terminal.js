@@ -13,7 +13,7 @@
   const PROJECTS = {
     shipguarde: {
       tag: 'founder / 2026',
-      line: 'Release-quality platform. Multi-agent runs on every URL and pull request.',
+      line: 'AI code review on every pull request, then a real-browser check of the key flows.',
       stack: 'TypeScript / Next.js 15 / Fastify / BullMQ / PostgreSQL / Playwright',
       url: 'https://shipguarde.com',
     },
@@ -132,9 +132,10 @@
     },
 
     async about() {
-      await type('Founder and senior full-stack engineer. 9+ years.');
-      await type('Eight of them at Luzmo, a Belgian company, on European hours from India.');
-      await type('Now building ShipGuarde, a release-quality platform, mostly alone.');
+      await type('Founder of ShipGuarde. Engineer for 9+ years, 5+ engineers mentored.');
+      await type('ShipGuarde runs AI code review on every pull request, then checks the key flows in a real browser.');
+      await type('Built ShipGuarde solo, from an empty repo to a live product.');
+      await type('Eight years at Luzmo, a Belgian company, on European hours from India.');
       blank();
       line('<span class="term-dim">I like the unglamorous half: the retry that does not swallow a real failure,</span>');
       line('<span class="term-dim">the error message that says what to actually do. Nobody thanks you. They just do not leave.</span>');
@@ -312,7 +313,7 @@
   }
 
   async function greet() {
-    await type('<span class="term-accent">shubham shrivastav</span> / founder &amp; senior full-stack engineer');
+    await type('<span class="term-accent">shubham shrivastav</span> / founder of shipguarde &amp; engineering leader');
     line('<span class="term-dim">Type <span class="term-accent">help</span> for commands. Esc closes.</span>');
     blank();
   }
